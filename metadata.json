@@ -1,0 +1,5 @@
+{
+  "name": "VibeCheck AI",
+  "description": "AI-powered personality and style analyzer that interprets visual and vocal cues to guess orientation (for entertainment purposes).",
+  "requestFramePermissions": ["camera", "microphone"]
+}
